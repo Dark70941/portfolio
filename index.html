@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro Henrique - Desenvolvedor Full Stack</title>
+    <meta name="description" content="Portfólio de Pedro Henrique - Desenvolvedor Full Stack especializado em automação, IA e soluções web. 4 anos de experiência em freelances e projetos acadêmicos.">
+    <meta name="keywords" content="desenvolvedor, full stack, freelancer, automação, inteligência artificial, web development">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <i class="fas fa-code"></i>
+                <span>Pedro Henrique</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#sobre">Sobre</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Pedro Henrique</h1>
+            <h2>Desenvolvedor Full Stack</h2>
+            <p>Especializado em automação, inteligência artificial e soluções web. 4 anos de experiência criando sistemas que simplificam processos e trazem eficiência.</p>
+            <div class="hero-buttons">
+                <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                <a href="#contato" class="btn btn-secondary">Entrar em Contato</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <i class="fas fa-laptop-code"></i>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <p>Sou Pedro Henrique, tenho 18 anos e estou iniciando minha jornada no desenvolvimento de software, com interesse especial em automação, inteligência artificial e soluções web.</p>
+                    <p>Desde 2022 estudo programação com o propósito de criar sistemas que realmente simplifiquem processos e tragam eficiência. Com 4 anos de experiência, realizo freelances de projetos, landing pages e implementações diversas.</p>
+                    <div class="sobre-stats">
+                        <div class="stat">
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">Anos de Experiência</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Clientes Satisfeitos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-skills">
+                    <h3>Tecnologias</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-hashtag"></i>
+                            <span>C#</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-server"></i>
+                            <span>ASP.NET Core</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>SQL Server</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos Section -->
+    <section id="projetos" class="projetos">
+        <div class="container">
+            <h2>Meus Projetos</h2>
+            <div class="projetos-tabs">
+                <button class="tab-btn active" data-tab="ecommerce">E-commerce de Periféricos</button>
+                <button class="tab-btn" data-tab="criancafeliz">Sistema Criança Feliz</button>
+                <button class="tab-btn" data-tab="lavarapido">Lava Rápido Express</button>
+                <button class="tab-btn" data-tab="marcel3d">Impressão 3D</button>
+            </div>
+
+            <!-- E-commerce Tab -->
+            <div class="tab-content active" id="ecommerce">
+                <div class="projeto-header">
+                    <h3>E-commerce de Periféricos e Peças</h3>
+                    <div class="projeto-tags">
+                        <span class="tag">Projeto Acadêmico</span>
+                        <span class="tag">ASP.NET Core</span>
+                        <span class="tag">C#</span>
+                        <span class="tag">Entity Framework</span>
+                    </div>
+                </div>
+                <div class="projeto-content">
+                    <div class="projeto-info">
+                        <p>E-commerce completo e 100% funcional desenvolvido para projeto de faculdade, especializado em periféricos e peças de computador. Sistema robusto com todas as funcionalidades de um e-commerce real.</p>
+                        
+                        <h4>Diferenciais e Tecnologias</h4>
+                        <ul>
+                            <li><strong>Arquitetura MVC Completa:</strong> ASP.NET Core 9.0 com padrões Repository e Service Layer</li>
+                            <li><strong>Sistema de Pagamento:</strong> Integração completa com Mercado Pago (cartão, PIX, boleto)</li>
+                            <li><strong>Autenticação Dupla:</strong> Sistema próprio para clientes + ASP.NET Identity para funcionários</li>
+                            <li><strong>Busca Avançada:</strong> Sistema de filtros dinâmicos e busca em tempo real</li>
+                            <li><strong>Painel Administrativo:</strong> Gestão completa de produtos, categorias, cupons e pedidos</li>
+                            <li><strong>Sistema de Cupons:</strong> Descontos automáticos e promoções (WELCOME10, FREESHIP, GAMING20)</li>
+                            <li><strong>Webhook Integrado:</strong> Notificações automáticas de pagamento via ngrok</li>
+                            <li><strong>Design Responsivo:</strong> Interface moderna com Bootstrap 5 e Font Awesome</li>
+                        </ul>
+
+                        <h4>Funcionalidades Implementadas</h4>
+                        <div class="features-grid">
+                            <div class="feature">✅ Carrinho de compras persistente</div>
+                            <div class="feature">✅ Sistema de avaliações e reviews</div>
+                            <div class="feature">✅ Checkout completo com validações</div>
+                            <div class="feature">✅ Rastreamento de pedidos</div>
+                            <div class="feature">✅ Sistema de categorias (8 categorias)</div>
+                            <div class="feature">✅ Ordenação por preço, nome, avaliação</div>
+                            <div class="feature">✅ Sidebar hambúrguer responsiva</div>
+                            <div class="feature">✅ API REST com Swagger</div>
+                        </div>
+
+                    </div>
+                    <div class="projeto-images">
+                        <div class="image-gallery">
+                            <div class="image-item">
+                                <img src="images/ecommerce-home.jpg" alt="Tela inicial do e-commerce de periféricos" onclick="openModal(this)">
+                                <p>Página inicial com categorias e produtos em destaque</p>
+                            </div>
+                            <div class="image-item">
+                                <img src="images/ecommerce-login.jpg" alt="Tela de login do e-commerce" onclick="openModal(this)">
+                                <p>Sistema de autenticação com design moderno</p>
+                            </div>
+                            <div class="image-item">
+                                <img src="images/ecommerce-admin.jpg" alt="Painel administrativo do e-commerce" onclick="openModal(this)">
+                                <p>Painel administrativo completo para gestão</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sistema Criança Feliz Tab -->
+            <div class="tab-content" id="criancafeliz">
+                <div class="projeto-header">
+                    <h3>Sistema de Gestão para Associação Criança Feliz</h3>
+                    <div class="projeto-tags">
+                        <span class="tag">Projeto Integrador</span>
+                        <span class="tag">Trabalho em Grupo</span>
+                        <span class="tag">PHP</span>
+                        <span class="tag">MVC</span>
+                    </div>
+                </div>
+                <div class="projeto-content">
+                    <div class="projeto-info">
+                        <p>Sistema web completo desenvolvido em grupo para a disciplina de Projeto Integrador da faculdade, destinado a auxiliar uma instituição de apoio a crianças. O projeto implementa uma solução robusta para gestão de acolhimentos, atendimentos e acompanhamento psicológico.</p>
+                        
+                        <h4>Objetivo e Propósito</h4>
+                        <ul>
+                            <li><strong>Missão Social:</strong> Auxiliar instituições que trabalham com crianças em situação de vulnerabilidade</li>
+                            <li><strong>Gestão Eficiente:</strong> Centralizar informações e processos em uma plataforma única</li>
+                            <li><strong>Acompanhamento Contínuo:</strong> Facilitar o monitoramento do desenvolvimento das crianças</li>
+                            <li><strong>Relatórios Gerenciais:</strong> Fornecer dados para tomada de decisões e prestação de contas</li>
+                            <li><strong>Segurança de Dados:</strong> Proteger informações sensíveis com sistema de autenticação robusto</li>
+                        </ul>
+
+                        <h4>Arquitetura e Tecnologias</h4>
+                        <ul>
+                            <li><strong>Arquitetura MVC:</strong> Padrão Model-View-Controller para organização do código</li>
+                            <li><strong>Backend PHP:</strong> Linguagem server-side com orientação a objetos</li>
+                            <li><strong>Sistema de Autenticação:</strong> Controle de acesso com sessões seguras</li>
+                            <li><strong>Interface Responsiva:</strong> Design adaptativo para diferentes dispositivos</li>
+                            <li><strong>Banco de Dados:</strong> Estrutura relacional para armazenamento seguro</li>
+                            <li><strong>Validações:</strong> Sistema completo de validação de dados</li>
+                        </ul>
+
+                        <h4>Módulos Implementados</h4>
+                        <div class="features-grid">
+                            <div class="feature">✅ Sistema de Login e Autenticação</div>
+                            <div class="feature">✅ Dashboard com Calendário Interativo</div>
+                            <div class="feature">✅ Gestão de Fichas de Acolhimento</div>
+                            <div class="feature">✅ Controle de Frequência e Presenças</div>
+                            <div class="feature">✅ Acompanhamento Psicológico</div>
+                            <div class="feature">✅ Relatórios Socioeconômicos</div>
+                            <div class="feature">✅ Sistema de Alertas Prioritários</div>
+                            <div class="feature">✅ Gestão de Usuários e Permissões</div>
+                        </div>
+
+                        <h4>Funcionalidades Principais</h4>
+                        <ul>
+                            <li><strong>Dashboard Inteligente:</strong> Visão geral com calendário, alertas e estatísticas em tempo real</li>
+                            <li><strong>Fichas de Acolhimento:</strong> Cadastro completo com dados pessoais, responsáveis e histórico</li>
+                            <li><strong>Controle de Frequência:</strong> Registro de presenças, faltas justificadas e não justificadas</li>
+                            <li><strong>Alertas Automáticos:</strong> Notificações para casos que requerem atenção especial</li>
+                            <li><strong>Relatórios Detalhados:</strong> Exportação de dados para análise e prestação de contas</li>
+                            <li><strong>Busca Avançada:</strong> Filtros por nome, CPF, idade e outras características</li>
+                            <li><strong>Categorização por Idade:</strong> Separação automática entre crianças, adolescentes e adultos</li>
+                            <li><strong>Anotações do Calendário:</strong> Sistema de lembretes e agendamentos</li>
+                        </ul>
+                    </div>
+                    <div class="projeto-images">
+                        <div class="image-gallery">
+                            <div class="image-item">
+                                <img src="images/tela login.png" alt="Tela de login do Sistema Criança Feliz" onclick="openModal(this)">
+                                <p>Tela de login moderna com autenticação segura</p>
+                            </div>
+                            <div class="image-item">
+                                <img src="images/agenda.png" alt="Dashboard com agenda do Sistema Criança Feliz" onclick="openModal(this)">
+                                <p>Dashboard principal com calendário interativo e alertas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lava Rápido Tab -->
+            <div class="tab-content" id="lavarapido">
+                <div class="projeto-header">
+                    <h3>Lava Rápido Express</h3>
+                    <div class="projeto-tags">
+                        <span class="tag">Freelance</span>
+                        <span class="tag">Landing Page</span>
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                    </div>
+                </div>
+                <div class="projeto-content">
+                    <div class="projeto-info">
+                        <p>Landing page profissional desenvolvida para empresa de lava rápido, focada em conversão e experiência do usuário. Projeto freelance com design moderno e totalmente responsivo.</p>
+                        
+                        <h4>Diferenciais e Tecnologias</h4>
+                        <ul>
+                            <li><strong>Design Responsivo:</strong> Layout adaptativo para todos os dispositivos (mobile-first)</li>
+                            <li><strong>Performance Otimizada:</strong> CSS e JavaScript puros para carregamento rápido</li>
+                            <li><strong>UX/UI Moderna:</strong> Interface limpa com foco na conversão</li>
+                            <li><strong>Integração WhatsApp:</strong> Botão flutuante para contato direto</li>
+                            <li><strong>SEO Otimizado:</strong> Meta tags e estrutura semântica</li>
+                            <li><strong>Animações Suaves:</strong> Transições CSS para melhor experiência</li>
+                            <li><strong>Seções Estratégicas:</strong> Sobre, serviços, contato e localização</li>
+                            <li><strong>Google Maps Integrado:</strong> Localização interativa</li>
+                        </ul>
+
+                        <h4>Funcionalidades Implementadas</h4>
+                        <div class="features-grid">
+                            <div class="feature">✅ Header fixo com navegação suave</div>
+                            <div class="feature">✅ Hero section impactante</div>
+                            <div class="feature">✅ Seção sobre com estatísticas</div>
+                            <div class="feature">✅ Serviços 24h destacados</div>
+                            <div class="feature">✅ Formulário de contato</div>
+                            <div class="feature">✅ Botão WhatsApp flutuante</div>
+                            <div class="feature">✅ Mapa interativo</div>
+                            <div class="feature">✅ Footer com redes sociais</div>
+                        </div>
+                    </div>
+                    <div class="projeto-images">
+                        <div class="image-gallery">
+                            <div class="image-item">
+                                <img src="images/lavarapido-sobre.jpg" alt="Seção sobre do Lava Rápido Express" onclick="openModal(this)">
+                                <p>Seção "Sobre Nós" com estatísticas e informações da empresa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Impressão 3D Tab -->
+            <div class="tab-content" id="marcel3d">
+                <div class="projeto-header">
+                    <h3>Venda de Objetos Feitos por Impressora 3D</h3>
+                    <div class="projeto-tags">
+                        <span class="tag">Freelance</span>
+                        <span class="tag">Landing Page</span>
+                        <span class="tag">E-commerce</span>
+                        <span class="tag">HTML5</span>
+                    </div>
+                </div>
+                <div class="projeto-content">
+                    <div class="projeto-info">
+                        <p>Landing page para venda de objetos feitos por impressora 3D, especializada em animes, carros, dragões e diversos materiais. Projeto freelance com foco em apresentação visual dos produtos.</p>
+                        
+                        <h4>Diferenciais e Tecnologias</h4>
+                        <ul>
+                            <li><strong>Galeria Interativa:</strong> Modal responsivo para visualização de produtos</li>
+                            <li><strong>8 Cores Disponíveis:</strong> Sistema de cores para personalização (amarelo, azul, vermelho, roxo, rosa bebê, preto, branco, cinza)</li>
+                            <li><strong>Medidas de Segurança:</strong> Proteção contra cópia de conteúdo e imagens</li>
+                            <li><strong>SEO Otimizado:</strong> Meta tags e estrutura semântica completa</li>
+                            <li><strong>Performance:</strong> Lazy loading e compressão GZIP</li>
+                            <li><strong>Responsividade Total:</strong> Layout adaptativo para todos os dispositivos</li>
+                            <li><strong>Proteção de Conteúdo:</strong> .htaccess com medidas de segurança</li>
+                            <li><strong>Modal Avançado:</strong> Visualização em tela cheia com controles touch</li>
+                        </ul>
+
+                        <h4>Funcionalidades Implementadas</h4>
+                        <div class="features-grid">
+                            <div class="feature">✅ Galeria de produtos com modal</div>
+                            <div class="feature">✅ Sistema de cores interativo</div>
+                            <div class="feature">✅ Proteção contra hotlinking</div>
+                            <div class="feature">✅ Prevenção de clique direito</div>
+                            <div class="feature">✅ Bloqueio de ferramentas dev</div>
+                            <div class="feature">✅ Headers de segurança</div>
+                            <div class="feature">✅ Cache otimizado</div>
+                            <div class="feature">✅ Integração redes sociais</div>
+                        </div>
+                    </div>
+                    <div class="projeto-images">
+                        <div class="image-gallery">
+                            <div class="image-item">
+                                <img src="images/marcel3d-trabalhos.jpg" alt="Galeria de trabalhos de impressão 3D" onclick="openModal(this)">
+                                <p>Galeria "Nossos Trabalhos" com produtos 3D diversos</p>
+                            </div>
+                            <div class="image-item">
+                                <img src="images/marcel3d-cores.jpg" alt="Sistema de cores para impressão 3D" onclick="openModal(this)">
+                                <p>Sistema de cores disponíveis para personalização</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contato-content-center">
+                <div class="contato-info">
+                    <div class="contato-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:pedrohcd2007@gmail.com" target="_blank">pedrohcd2007@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/pedrohenriquecardozodias/" target="_blank" rel="noopener noreferrer">linkedin.com/in/pedrohenriquecardozodias</a>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/Dark70941" target="_blank" rel="noopener noreferrer">github.com/Dark70941</a>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/5515991562526" target="_blank" rel="noopener noreferrer">(15) 99156-2526</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Pedro Henrique</h4>
+                    <p>Desenvolvedor Full Stack especializado em automação, IA e soluções web.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/pedrohenriquecardozodias/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Dark70941" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                        <a href="https://wa.me/5515991562526" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>(15) 99156-2526</li>
+                        <li>pedrohcd2007@gmail.com</li>
+                        <li>São Paulo - SP</li>
+                        <li>Disponível para freelances</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Tecnologias</h4>
+                    <ul>
+                        <li>C# / ASP.NET Core</li>
+                        <li>HTML5 / CSS3 / JavaScript</li>
+                        <li>SQL Server / Entity Framework</li>
+                        <li>Bootstrap / Font Awesome</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Pedro Henrique. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para imagens -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+# Configuração do GitHub Pages
+title: "Pedro Henrique - Desenvolvedor Full Stack"
+description: "Portfólio profissional de Pedro Henrique - Especialista em automação, IA e soluções web"
+author: "Pedro Henrique"
+email: "pedro.dev@email.com"
+url: "https://SEU_USUARIO.github.io"
+baseurl: "/portfolio"
+
+# SEO
+lang: pt-BR
+timezone: America/Sao_Paulo
+
+# GitHub Pages
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Exclude files
+exclude:
+  - README.md
+  - .gitignore
+  - .git/
+  - node_modules/
+  - package.json
+
+# Include files
+include:
+  - _pages
+  - assets
+
+# Markdown
+markdown: kramdown
+highlighter: rouge
+
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /:collection/:name/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
