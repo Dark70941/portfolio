@@ -4,9 +4,9 @@ Portfólio profissional desenvolvido para showcasing de projetos e habilidades e
 
 ## 👨‍💻 Sobre o Desenvolvedor
 
-**Pedro Henrique** - 18 anos, desenvolvedor Full Stack com 4 anos de experiência em:
+**Pedro Henrique Cardozo Dias** - 19 anos, tecnólogo em Análise e Desenvolvimento de Sistemas pela FATEC Sorocaba (AMS, 
 - Automação e Inteligência Artificial
 - Soluções Web (E-commerce, Landing Pages)
-- Freelances e Projetos Acadêmicos
+- Projetos acadêmicos, sistema para cliente real e projetos pessoais
 
 *Desenvolvido por Pedro Henrique - Transformando ideias em soluções digitais! 🚀*
