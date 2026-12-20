@@ -1,437 +1,196 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pedro Henrique - Desenvolvedor Full Stack</title>
-    <meta name="description" content="Portfólio de Pedro Henrique Cardozo Dias - Desenvolvedor Full Stack Júnior, tecnólogo em ADS pela FATEC Sorocaba, com projetos de automação, IA e soluções web.">
-    <meta name="keywords" content="desenvolvedor, full stack, freelancer, automação, inteligência artificial, web development">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pedro Henrique Cardozo Dias — Desenvolvedor Full Stack</title>
+<meta name="description" content="Portfólio de Pedro Henrique Cardozo Dias, desenvolvedor full stack e analista de sistemas. Sistemas web, automação, IA aplicada, AWS, Docker e CI/CD. Tecnólogo em ADS pela FATEC Sorocaba.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0f1a;--bg2:#0f1729;--card:#111a2e;--line:#1e2a45;--text:#e8edf7;--muted:#9fb0cc;--accent:#38bdf8;--accent2:#818cf8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(10,15,26,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:"JetBrains Mono",monospace;font-weight:600;color:var(--text);font-size:1.05rem}
+.logo span{color:var(--accent)}
+.menu{display:flex;gap:28px}
+.menu a{color:var(--muted);font-weight:500;font-size:.95rem}
+.menu a:hover{color:var(--text)}
+.burger{display:none;background:none;border:0;color:var(--text);font-size:1.5rem;cursor:pointer}
+.hero{padding:96px 0 72px;background:radial-gradient(700px 380px at 85% -10%,rgba(56,189,248,.16),transparent),radial-gradient(600px 340px at 0% 0%,rgba(129,140,248,.14),transparent)}
+.eyebrow{font-family:"JetBrains Mono",monospace;color:var(--accent);font-size:.9rem;letter-spacing:.04em;margin-bottom:14px}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{margin:22px 0 32px;font-size:1.18rem;color:var(--muted);max-width:680px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:10px;font-weight:600;font-size:.98rem;transition:.2s}
+.btn-p{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#06101f}
+.btn-p:hover{transform:translateY(-2px)}
+.btn-s{border:1px solid var(--line);color:var(--text);background:var(--card)}
+.btn-s:hover{border-color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.stat b{font-size:1.7rem;display:block;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.9rem}
+section{padding:72px 0}
+section.alt{background:var(--bg2)}
+h2{font-size:2rem;font-weight:800;letter-spacing:-.01em;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:36px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;transition:.2s}
+.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.card h3{font-size:1.22rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.97rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:rgba(56,189,248,.06)}
+.card .links{margin-top:18px;display:flex;gap:18px;font-weight:600;font-size:.94rem}
+.skill h3{font-size:1.05rem;color:var(--accent)}
+.skill ul{list-style:none;color:var(--muted);font-size:.95rem}
+.skill li{padding:3px 0}
+.timeline{border-left:2px solid var(--line);padding-left:28px;display:grid;gap:36px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-37px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.job h3{font-size:1.18rem}
+.job .when{font-family:"JetBrains Mono",monospace;color:var(--accent);font-size:.85rem}
+.job p,.job li{color:var(--muted)}
+.job ul{margin:8px 0 0 18px}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:40px}
+.about p{color:var(--muted);margin-bottom:16px}
+.about p b{color:var(--text)}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;height:fit-content}
+.facts div{padding:9px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.facts div:last-child{border:0}
+.facts span{color:var(--muted);display:block;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em}
+.contact{text-align:center}
+.contact .btns{justify-content:center;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.9rem;text-align:center}
+@media(max-width:760px){.menu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg2);flex-direction:column;padding:20px 24px;gap:16px;border-bottom:1px solid var(--line)}.menu.open{display:flex}.burger{display:block}.stats{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.hero{padding:64px 0 48px}}
+</style>
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
-        <nav class="nav">
-            <div class="nav-brand">
-                <i class="fas fa-code"></i>
-                <span>Pedro Henrique</span>
-            </div>
-            <div class="nav-menu" id="nav-menu">
-                <a href="#sobre">Sobre</a>
-                <a href="#projetos">Projetos</a>
-                <a href="#contato">Contato</a>
-            </div>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </nav>
-    </header>
+<header><div class="wrap"><nav>
+<a class="logo" href="#">pedro<span>.</span>dev</a>
+<button class="burger" id="burger" aria-label="Menu">☰</button>
+<div class="menu" id="menu">
+<a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#skills">Skills</a><a href="#experiencia">Experiência</a><a href="#contato">Contato</a>
+</div>
+</nav></div></header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Pedro Henrique</h1>
-            <h2>Desenvolvedor Full Stack</h2>
-            <p>Especializado em automação, inteligência artificial e soluções web, criando sistemas que simplificam processos e trazem eficiência.</p>
-            <div class="hero-buttons">
-                <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
-                <a href="#contato" class="btn btn-secondary">Entrar em Contato</a>
-            </div>
-        </div>
-        <div class="hero-image">
-            <i class="fas fa-laptop-code"></i>
-        </div>
-    </section>
+<div class="hero"><div class="wrap">
+<p class="eyebrow">// desenvolvedor full stack &amp; analista de sistemas</p>
+<h1>Pedro Henrique<br><span class="grad">Cardozo Dias</span></h1>
+<p class="lead">Construo sistemas web completos — do banco de dados ao deploy em nuvem. Experiência com sistema em produção para cliente real, assistente de IA com RAG publicado na AWS e pipelines de CI/CD automatizadas.</p>
+<div class="btns">
+<a class="btn btn-p" href="#projetos">Ver projetos</a>
+<a class="btn btn-s" href="curriculo.pdf" download>Baixar currículo (PDF)</a>
+<a class="btn btn-s" href="https://github.com/Dark70941" target="_blank" rel="noopener">GitHub</a>
+</div>
+<div class="stats">
+<div class="stat"><b>2026</b><span>Tecnólogo em ADS — FATEC Sorocaba (AMS)</span></div>
+<div class="stat"><b>534</b><span>trechos na base vetorial do assistente de IA</span></div>
+<div class="stat"><b>DEV + PROD</b><span>ambientes publicados na AWS com CloudFormation</span></div>
+<div class="stat"><b>8 jobs</b><span>na pipeline de CI/CD com GitHub Actions</span></div>
+</div>
+</div></div>
 
-    <!-- Sobre Section -->
-    <section id="sobre" class="sobre">
-        <div class="container">
-            <h2>Sobre Mim</h2>
-            <div class="sobre-content">
-                <div class="sobre-text">
-                    <p>Sou Pedro Henrique Cardozo Dias, tenho 19 anos, sou tecnólogo em Análise e Desenvolvimento de Sistemas pela FATEC Sorocaba (AMS, 20</p>
-                    <p>Desde 2022 estudo e desenvolvo projetos de pro</p>
-                    <div class="sobre-stats">
-                        <div class="stat">
-                            <span class="stat-number">4+</span>
-                            <span class="stat-label">Anos de Estudo e Projetos</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">100%</span>
-                            <span class="stat-label">Clientes Satisfeitos</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="sobre-skills">
-                    <h3>Tecnologias</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-html5"></i>
-                            <span>HTML5</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-css3-alt"></i>
-                            <span>CSS3</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-js-square"></i>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-hashtag"></i>
-                            <span>C#</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-server"></i>
-                            <span>ASP.NET Core</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>SQL Server</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section id="sobre"><div class="wrap">
+<h2>Sobre</h2>
+<p class="sub">Quem eu sou e como eu trabalho.</p>
+<div class="about">
+<div>
+<p>Sou <b>tecnólogo em Análise e Desenvolvimento de Sistemas pela FATEC Sorocaba</b> (modelo AMS, concluído em 2026), com formação técnica anterior em Desenvolvimento de Sistemas pela ETEC Fernando Prestes. São cinco anos de formação contínua em desenvolvimento de software.</p>
+<p>Na prática, já entreguei um <b>sistema web full stack para cliente real</b> — a gestão de atendimentos da Associação Criança Feliz de Sorocaba, com agendamento, prontuários, controle de presença, usuários e logs — e um <b>assistente de IA com RAG</b> que responde dúvidas de ERP citando as fontes, publicado em ambientes DEV e PROD na AWS.</p>
+<p>Meu foco é <b>automação, inteligência artificial aplicada e soluções web</b> que simplificam processos: código limpo, deploy automatizado e sistemas que funcionam de verdade, não só na apresentação.</p>
+</div>
+<div class="facts">
+<div><span>Localização</span>Sorocaba, SP — presencial, híbrido ou remoto</div>
+<div><span>Formação</span>ADS, FATEC Sorocaba (AMS) · Técnico, ETEC Fernando Prestes</div>
+<div><span>Stack principal</span>PHP · JavaScript · Python · MySQL · AWS · Docker</div>
+<div><span>Idiomas</span>Português nativo · Inglês básico · Espanhol básico</div>
+</div>
+</div>
+</div></section>
 
-    <!-- Projetos Section -->
-    <section id="projetos" class="projetos">
-        <div class="container">
-            <h2>Meus Projetos</h2>
-            <div class="projetos-tabs">
-                <button class="tab-btn active" data-tab="ecommerce">E-commerce de Periféricos</button>
-                <button class="tab-btn" data-tab="criancafeliz">Sistema Criança Feliz</button>
-                <button class="tab-btn" data-tab="lavarapido">Lava Rápido Express</button>
-                <button class="tab-btn" data-tab="marcel3d">Impressão 3D</button>
-            </div>
+<section id="projetos" class="alt"><div class="wrap">
+<h2>Projetos em destaque</h2>
+<p class="sub">Trabalhos reais, com arquitetura, deploy e código por trás.</p>
+<div class="grid">
+<article class="card">
+<h3>ERP Helpper — Assistente de IA com RAG</h3>
+<p>Chat web que responde dúvidas sobre o UNO ERP (rejeições de NF-e) com base em conhecimento próprio: workflow n8n chama uma Search API em Python/Flask que busca em base vetorial ChromaDB com 534 trechos e responde citando as fontes. Deploy em DEV e PROD na AWS com CloudFormation, container Docker, logs centralizados no CloudWatch e backup em S3.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">ChromaDB</span><span class="tag">n8n</span><span class="tag">AWS</span><span class="tag">Docker</span></div>
+</article>
+<article class="card">
+<h3>Sistema Associação Criança Feliz</h3>
+<p>Sistema web de gestão de atendimentos desenvolvido para a Associação Criança Feliz de Sorocaba: agendamento, acolhimento, ficha socioeconômica, prontuários, módulo de psicologia, controle de presença e faltas, gestão de usuários e logs, com login, recuperação de senha e controle de acesso por sessão.</p>
+<div class="tags"><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">MySQL</span><span class="tag">HTML5</span><span class="tag">CSS3</span></div>
+</article>
+<article class="card">
+<h3>Pipeline CI/CD completa</h3>
+<p>Pipeline de integração e entrega contínua no GitHub Actions com 8 jobs automatizados: build, testes com Jest, qualidade com ESLint, segurança com SAST e auditoria de dependências, empacotamento, deploy no GitHub Pages, smoke test em Go e release.</p>
+<div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Jest</span><span class="tag">ESLint</span><span class="tag">Go</span><span class="tag">CI/CD</span></div>
+<div class="links"><a href="https://dark70941.github.io/projetodevopspipeline/" target="_blank" rel="noopener">Demo →</a><a href="https://github.com/Dark70941/projetodevopspipeline" target="_blank" rel="noopener">Código →</a></div>
+</article>
+</div>
+</div></section>
 
-            <!-- E-commerce Tab -->
-            <div class="tab-content active" id="ecommerce">
-                <div class="projeto-header">
-                    <h3>E-commerce de Periféricos e Peças</h3>
-                    <div class="projeto-tags">
-                        <span class="tag">Projeto Acadêmico</span>
-                        <span class="tag">ASP.NET Core</span>
-                        <span class="tag">C#</span>
-                        <span class="tag">Entity Framework</span>
-                    </div>
-                </div>
-                <div class="projeto-content">
-                    <div class="projeto-info">
-                        <p>E-commerce completo e 100% funcional desenvolvido para projeto de faculdade, especializado em periféricos e peças de computador. Sistema robusto com todas as funcionalidades de um e-commerce real.</p>
-                        
-                        <h4>Diferenciais e Tecnologias</h4>
-                        <ul>
-                            <li><strong>Arquitetura MVC Completa:</strong> ASP.NET Core 9.0 com padrões Repository e Service Layer</li>
-                            <li><strong>Sistema de Pagamento:</strong> Integração completa com Mercado Pago (cartão, PIX, boleto)</li>
-                            <li><strong>Autenticação Dupla:</strong> Sistema próprio para clientes + ASP.NET Identity para funcionários</li>
-                            <li><strong>Busca Avançada:</strong> Sistema de filtros dinâmicos e busca em tempo real</li>
-                            <li><strong>Painel Administrativo:</strong> Gestão completa de produtos, categorias, cupons e pedidos</li>
-                            <li><strong>Sistema de Cupons:</strong> Descontos automáticos e promoções (WELCOME10, FREESHIP, GAMING20)</li>
-                            <li><strong>Webhook Integrado:</strong> Notificações automáticas de pagamento via ngrok</li>
-                            <li><strong>Design Responsivo:</strong> Interface moderna com Bootstrap 5 e Font Awesome</li>
-                        </ul>
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<p class="sub">Tecnologias que uso no dia a dia.</p>
+<div class="grid">
+<div class="card skill"><h3>Back-end</h3><ul><li>PHP · Python (Flask/Gunicorn) · C#</li><li>APIs REST · autenticação e sessões</li><li>Automação com n8n</li></ul></div>
+<div class="card skill"><h3>Front-end</h3><ul><li>JavaScript · HTML5 · CSS3</li><li>React · Bootstrap</li><li>Interfaces responsivas</li></ul></div>
+<div class="card skill"><h3>Banco de dados</h3><ul><li>MySQL · Oracle/SQL</li><li>ChromaDB (vetorial, para RAG)</li><li>Modelagem relacional</li></ul></div>
+<div class="card skill"><h3>Nuvem &amp; DevOps</h3><ul><li>AWS: EC2 · S3 · CloudFormation · CloudWatch · API Gateway</li><li>Docker e Docker Compose</li><li>GitHub Actions (CI/CD) · Git/GitHub</li></ul></div>
+</div>
+</div></section>
 
-                        <h4>Funcionalidades Implementadas</h4>
-                        <div class="features-grid">
-                            <div class="feature">✅ Carrinho de compras persistente</div>
-                            <div class="feature">✅ Sistema de avaliações e reviews</div>
-                            <div class="feature">✅ Checkout completo com validações</div>
-                            <div class="feature">✅ Rastreamento de pedidos</div>
-                            <div class="feature">✅ Sistema de categorias (8 categorias)</div>
-                            <div class="feature">✅ Ordenação por preço, nome, avaliação</div>
-                            <div class="feature">✅ Sidebar hambúrguer responsiva</div>
-                            <div class="feature">✅ API REST com Swagger</div>
-                        </div>
+<section id="experiencia" class="alt"><div class="wrap">
+<h2>Experiência</h2>
+<p class="sub">Trajetória profissional e formação.</p>
+<div class="timeline">
+<div class="job">
+<span class="when">jul/2025 — dez/2025</span>
+<h3>Desenvolvedor Full Stack — Associação Criança Feliz de Sorocaba</h3>
+<p>Desenvolvimento do sistema web de gestão e organização dos atendimentos das crianças da associação, do levantamento de requisitos ao deploy.</p>
+<ul><li>Módulos de agendamento, acolhimento, prontuários, psicologia, presença/faltas, usuários e logs</li><li>PHP, JavaScript, HTML5, CSS3, MySQL e Git</li></ul>
+</div>
+<div class="job">
+<h3>Suporte Técnico e Manutenção</h3>
+<ul><li>Instalação e configuração de softwares, formatação de sistemas e manutenção preventiva e corretiva de hardware</li><li>Planilhas em Excel para controle financeiro, cálculos e orçamentos</li><li>Organização de dados operacionais e suporte direto aos usuários</li></ul>
+</div>
+<div class="job">
+<span class="when">concluído em 2026</span>
+<h3>Tecnólogo em Análise e Desenvolvimento de Sistemas — FATEC Sorocaba (AMS)</h3>
+<p>Formação full stack (desenvolvimento web, banco de dados, nuvem/DevOps e inteligência artificial), com entrega de sistema funcional em Projeto Integrador.</p>
+</div>
+<div class="job">
+<span class="when">2022 — 2024</span>
+<h3>Ensino Médio + Técnico em Desenvolvimento de Sistemas — ETEC Fernando Prestes</h3>
+<p>Formação técnica integrada, base da trajetória em desenvolvimento de software.</p>
+</div>
+</div>
+</div></section>
 
-                    </div>
-                    <div class="projeto-images">
-                        <div class="image-gallery">
-                            <div class="image-item">
-                                <img src="images/ecommerce-home.jpg" alt="Tela inicial do e-commerce de periféricos" onclick="openModal(this)">
-                                <p>Página inicial com categorias e produtos em destaque</p>
-                            </div>
-                            <div class="image-item">
-                                <img src="images/ecommerce-login.jpg" alt="Tela de login do e-commerce" onclick="openModal(this)">
-                                <p>Sistema de autenticação com design moderno</p>
-                            </div>
-                            <div class="image-item">
-                                <img src="images/ecommerce-admin.jpg" alt="Painel administrativo do e-commerce" onclick="openModal(this)">
-                                <p>Painel administrativo completo para gestão</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<section id="contato" class="contact"><div class="wrap">
+<h2>Vamos conversar?</h2>
+<p class="sub" style="margin:0 auto">Aberto a oportunidades em desenvolvimento de software e análise de sistemas — Sorocaba e região ou remoto.</p>
+<div class="btns">
+<a class="btn btn-p" href="mailto:pedrohcd2007@gmail.com">pedrohcd2007@gmail.com</a>
+<a class="btn btn-s" href="https://www.linkedin.com/in/pedrohenriquecardozodias" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn btn-s" href="https://github.com/Dark70941" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div></section>
 
-            <!-- Sistema Criança Feliz Tab -->
-            <div class="tab-content" id="criancafeliz">
-                <div class="projeto-header">
-                    <h3>Sistema de Gestão para Associação Criança Feliz</h3>
-                    <div class="projeto-tags">
-                        <span class="tag">Projeto Integrador</span>
-                        <span class="tag">Trabalho em Grupo</span>
-                        <span class="tag">PHP</span>
-                        <span class="tag">MVC</span>
-                    </div>
-                </div>
-                <div class="projeto-content">
-                    <div class="projeto-info">
-                        <p>Sistema web completo desenvolvido em grupo para a disciplina de Projeto Integrador da faculdade, destinado a auxiliar uma instituição de apoio a crianças. O projeto implementa uma solução robusta para gestão de acolhimentos, atendimentos e acompanhamento psicológico.</p>
-                        
-                        <h4>Objetivo e Propósito</h4>
-                        <ul>
-                            <li><strong>Missão Social:</strong> Auxiliar instituições que trabalham com crianças em situação de vulnerabilidade</li>
-                            <li><strong>Gestão Eficiente:</strong> Centralizar informações e processos em uma plataforma única</li>
-                            <li><strong>Acompanhamento Contínuo:</strong> Facilitar o monitoramento do desenvolvimento das crianças</li>
-                            <li><strong>Relatórios Gerenciais:</strong> Fornecer dados para tomada de decisões e prestação de contas</li>
-                            <li><strong>Segurança de Dados:</strong> Proteger informações sensíveis com sistema de autenticação robusto</li>
-                        </ul>
-
-                        <h4>Arquitetura e Tecnologias</h4>
-                        <ul>
-                            <li><strong>Arquitetura MVC:</strong> Padrão Model-View-Controller para organização do código</li>
-                            <li><strong>Backend PHP:</strong> Linguagem server-side com orientação a objetos</li>
-                            <li><strong>Sistema de Autenticação:</strong> Controle de acesso com sessões seguras</li>
-                            <li><strong>Interface Responsiva:</strong> Design adaptativo para diferentes dispositivos</li>
-                            <li><strong>Banco de Dados:</strong> Estrutura relacional para armazenamento seguro</li>
-                            <li><strong>Validações:</strong> Sistema completo de validação de dados</li>
-                        </ul>
-
-                        <h4>Módulos Implementados</h4>
-                        <div class="features-grid">
-                            <div class="feature">✅ Sistema de Login e Autenticação</div>
-                            <div class="feature">✅ Dashboard com Calendário Interativo</div>
-                            <div class="feature">✅ Gestão de Fichas de Acolhimento</div>
-                            <div class="feature">✅ Controle de Frequência e Presenças</div>
-                            <div class="feature">✅ Acompanhamento Psicológico</div>
-                            <div class="feature">✅ Relatórios Socioeconômicos</div>
-                            <div class="feature">✅ Sistema de Alertas Prioritários</div>
-                            <div class="feature">✅ Gestão de Usuários e Permissões</div>
-                        </div>
-
-                        <h4>Funcionalidades Principais</h4>
-                        <ul>
-                            <li><strong>Dashboard Inteligente:</strong> Visão geral com calendário, alertas e estatísticas em tempo real</li>
-                            <li><strong>Fichas de Acolhimento:</strong> Cadastro completo com dados pessoais, responsáveis e histórico</li>
-                            <li><strong>Controle de Frequência:</strong> Registro de presenças, faltas justificadas e não justificadas</li>
-                            <li><strong>Alertas Automáticos:</strong> Notificações para casos que requerem atenção especial</li>
-                            <li><strong>Relatórios Detalhados:</strong> Exportação de dados para análise e prestação de contas</li>
-                            <li><strong>Busca Avançada:</strong> Filtros por nome, CPF, idade e outras características</li>
-                            <li><strong>Categorização por Idade:</strong> Separação automática entre crianças, adolescentes e adultos</li>
-                            <li><strong>Anotações do Calendário:</strong> Sistema de lembretes e agendamentos</li>
-                        </ul>
-                    </div>
-                    <div class="projeto-images">
-                        <div class="image-gallery">
-                            <div class="image-item">
-                                <img src="images/tela login.png" alt="Tela de login do Sistema Criança Feliz" onclick="openModal(this)">
-                                <p>Tela de login moderna com autenticação segura</p>
-                            </div>
-                            <div class="image-item">
-                                <img src="images/agenda.png" alt="Dashboard com agenda do Sistema Criança Feliz" onclick="openModal(this)">
-                                <p>Dashboard principal com calendário interativo e alertas</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Lava Rápido Tab -->
-            <div class="tab-content" id="lavarapido">
-                <div class="projeto-header">
-                    <h3>Lava Rápido Express</h3>
-                    <div class="projeto-tags">
-                        <span class="tag">Freelance</span>
-                        <span class="tag">Landing Page</span>
-                        <span class="tag">HTML5</span>
-                        <span class="tag">CSS3</span>
-                    </div>
-                </div>
-                <div class="projeto-content">
-                    <div class="projeto-info">
-                        <p>Landing page profissional desenvolvida para empresa de lava rápido, focada em conversão e experiência do usuário. Projeto freelance com design moderno e totalmente responsivo.</p>
-                        
-                        <h4>Diferenciais e Tecnologias</h4>
-                        <ul>
-                            <li><strong>Design Responsivo:</strong> Layout adaptativo para todos os dispositivos (mobile-first)</li>
-                            <li><strong>Performance Otimizada:</strong> CSS e JavaScript puros para carregamento rápido</li>
-                            <li><strong>UX/UI Moderna:</strong> Interface limpa com foco na conversão</li>
-                            <li><strong>Integração WhatsApp:</strong> Botão flutuante para contato direto</li>
-                            <li><strong>SEO Otimizado:</strong> Meta tags e estrutura semântica</li>
-                            <li><strong>Animações Suaves:</strong> Transições CSS para melhor experiência</li>
-                            <li><strong>Seções Estratégicas:</strong> Sobre, serviços, contato e localização</li>
-                            <li><strong>Google Maps Integrado:</strong> Localização interativa</li>
-                        </ul>
-
-                        <h4>Funcionalidades Implementadas</h4>
-                        <div class="features-grid">
-                            <div class="feature">✅ Header fixo com navegação suave</div>
-                            <div class="feature">✅ Hero section impactante</div>
-                            <div class="feature">✅ Seção sobre com estatísticas</div>
-                            <div class="feature">✅ Serviços 24h destacados</div>
-                            <div class="feature">✅ Formulário de contato</div>
-                            <div class="feature">✅ Botão WhatsApp flutuante</div>
-                            <div class="feature">✅ Mapa interativo</div>
-                            <div class="feature">✅ Footer com redes sociais</div>
-                        </div>
-                    </div>
-                    <div class="projeto-images">
-                        <div class="image-gallery">
-                            <div class="image-item">
-                                <img src="images/lavarapido-sobre.jpg" alt="Seção sobre do Lava Rápido Express" onclick="openModal(this)">
-                                <p>Seção "Sobre Nós" com estatísticas e informações da empresa</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Impressão 3D Tab -->
-            <div class="tab-content" id="marcel3d">
-                <div class="projeto-header">
-                    <h3>Venda de Objetos Feitos por Impressora 3D</h3>
-                    <div class="projeto-tags">
-                        <span class="tag">Freelance</span>
-                        <span class="tag">Landing Page</span>
-                        <span class="tag">E-commerce</span>
-                        <span class="tag">HTML5</span>
-                    </div>
-                </div>
-                <div class="projeto-content">
-                    <div class="projeto-info">
-                        <p>Landing page para venda de objetos feitos por impressora 3D, especializada em animes, carros, dragões e diversos materiais. Projeto freelance com foco em apresentação visual dos produtos.</p>
-                        
-                        <h4>Diferenciais e Tecnologias</h4>
-                        <ul>
-                            <li><strong>Galeria Interativa:</strong> Modal responsivo para visualização de produtos</li>
-                            <li><strong>8 Cores Disponíveis:</strong> Sistema de cores para personalização (amarelo, azul, vermelho, roxo, rosa bebê, preto, branco, cinza)</li>
-                            <li><strong>Medidas de Segurança:</strong> Proteção contra cópia de conteúdo e imagens</li>
-                            <li><strong>SEO Otimizado:</strong> Meta tags e estrutura semântica completa</li>
-                            <li><strong>Performance:</strong> Lazy loading e compressão GZIP</li>
-                            <li><strong>Responsividade Total:</strong> Layout adaptativo para todos os dispositivos</li>
-                            <li><strong>Proteção de Conteúdo:</strong> .htaccess com medidas de segurança</li>
-                            <li><strong>Modal Avançado:</strong> Visualização em tela cheia com controles touch</li>
-                        </ul>
-
-                        <h4>Funcionalidades Implementadas</h4>
-                        <div class="features-grid">
-                            <div class="feature">✅ Galeria de produtos com modal</div>
-                            <div class="feature">✅ Sistema de cores interativo</div>
-                            <div class="feature">✅ Proteção contra hotlinking</div>
-                            <div class="feature">✅ Prevenção de clique direito</div>
-                            <div class="feature">✅ Bloqueio de ferramentas dev</div>
-                            <div class="feature">✅ Headers de segurança</div>
-                            <div class="feature">✅ Cache otimizado</div>
-                            <div class="feature">✅ Integração redes sociais</div>
-                        </div>
-                    </div>
-                    <div class="projeto-images">
-                        <div class="image-gallery">
-                            <div class="image-item">
-                                <img src="images/marcel3d-trabalhos.jpg" alt="Galeria de trabalhos de impressão 3D" onclick="openModal(this)">
-                                <p>Galeria "Nossos Trabalhos" com produtos 3D diversos</p>
-                            </div>
-                            <div class="image-item">
-                                <img src="images/marcel3d-cores.jpg" alt="Sistema de cores para impressão 3D" onclick="openModal(this)">
-                                <p>Sistema de cores disponíveis para personalização</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contato Section -->
-    <section id="contato" class="contato">
-        <div class="container">
-            <h2>Entre em Contato</h2>
-            <div class="contato-content-center">
-                <div class="contato-info">
-                    <div class="contato-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email</h4>
-                            <a href="mailto:pedrohcd2007@gmail.com" target="_blank">pedrohcd2007@gmail.com</a>
-                        </div>
-                    </div>
-                    <div class="contato-item">
-                        <i class="fab fa-linkedin"></i>
-                        <div>
-                            <h4>LinkedIn</h4>
-                            <a href="https://www.linkedin.com/in/pedrohenriquecardozodias/" target="_blank" rel="noopener noreferrer">linkedin.com/in/pedrohenriquecardozodias</a>
-                        </div>
-                    </div>
-                    <div class="contato-item">
-                        <i class="fab fa-github"></i>
-                        <div>
-                            <h4>GitHub</h4>
-                            <a href="https://github.com/Dark70941" target="_blank" rel="noopener noreferrer">github.com/Dark70941</a>
-                        </div>
-                    </div>
-                    <div class="contato-item">
-                        <i class="fab fa-whatsapp"></i>
-                        <div>
-                            <h4>WhatsApp</h4>
-                            <a href="https://wa.me/5515991562526" target="_blank" rel="noopener noreferrer">(15) 99156-2526</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Pedro Henrique</h4>
-                    <p>Desenvolvedor Full Stack especializado em automação, IA e soluções web.</p>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/pedrohenriquecardozodias/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://github.com/Dark70941" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                        <a href="https://wa.me/5515991562526" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h4>Contato</h4>
-                    <ul>
-                        <li>(15) 99156-2526</li>
-                        <li>pedrohcd2007@gmail.com</li>
-                        <li>São Paulo - SP</li>
-                        <li>Disponível para freelances</li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Tecnologias</h4>
-                    <ul>
-                        <li>C# / ASP.NET Core</li>
-                        <li>HTML5 / CSS3 / JavaScript</li>
-                        <li>SQL Server / Entity Framework</li>
-                        <li>Bootstrap / Font Awesome</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; <span id="current-year"></span> Pedro Henrique. Todos os direitos reservados.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Modal para imagens -->
-    <div id="imageModal" class="modal">
-        <span class="close">&times;</span>
-        <img class="modal-content" id="modalImage">
-        <div id="caption"></div>
-    </div>
-
-    <script src="script.js"></script>
+<footer><div class="wrap">© 2026 Pedro Henrique Cardozo Dias · Sorocaba, SP · Feito com HTML, CSS e JavaScript</div></footer>
+<script>
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('menu').classList.toggle('open')});
+document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('menu').classList.remove('open')})});
+</script>
 </body>
 </html>
